@@ -1,4 +1,9 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "regions": ["pdx1"]
+  "regions": ["pdx1"],
+  "crons": [
+    { "path": "/api/keepalive?slot=morning", "schedule": "0 6 * * *" },
+    { "path": "/api/keepalive?slot=afternoon", "schedule": "0 14 * * *" },
+    { "path": "/api/keepalive?slot=night", "schedule": "0 22 * * *" }
+  ]
 }
